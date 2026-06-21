@@ -159,9 +159,7 @@ Potential enhancements include:
 
 ---
 
-## Author
 
-**Sudarsan**
 
 ---
 
